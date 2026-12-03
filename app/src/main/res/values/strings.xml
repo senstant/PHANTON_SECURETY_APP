@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">PHANTOM</string>
+    <string name="app_tagline">DEVICE SECURITY CENTER</string>
+    <string name="local_mode_badge">LOCAL MODE · OFFLINE</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_protect">Protect</string>
+    <string name="nav_automation">Automation</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_settings">Settings</string>
+</resources>
